@@ -69,3 +69,4 @@ and authorized network monitoring only.
 
 Recon-404-afk
 Cyber Security Student
+<img width="1075" height="716" alt="SYNTRA Wolf Shield Cybersecurity Logo" src="https://github.com/user-attachments/assets/0df66b5f-0399-4cd7-95de-c9a92e668f55" />
